@@ -1,6 +1,6 @@
 {
   "username": "Poornitha-Yasas",
-  "fetched": "2026-12-30",
+  "fetched": "2026-12-31",
   "days": [
     {
       "date": "2025-12-28",
@@ -1839,11 +1839,16 @@
     },
     {
       "date": "2026-12-30",
-      "level": 2,
-      "count": 7
+      "level": 3,
+      "count": 8
+    },
+    {
+      "date": "2026-12-31",
+      "level": 0,
+      "count": 0
     }
   ],
-  "total": 216,
+  "total": 217,
   "current_streak": 18,
   "longest_streak": 18,
   "best_day": {
