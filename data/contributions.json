@@ -1844,13 +1844,13 @@
     },
     {
       "date": "2026-12-31",
-      "level": 0,
-      "count": 0
+      "level": 3,
+      "count": 10
     }
   ],
-  "total": 217,
-  "current_streak": 18,
-  "longest_streak": 18,
+  "total": 227,
+  "current_streak": 19,
+  "longest_streak": 19,
   "best_day": {
     "date": "2026-12-27",
     "level": 4,
