@@ -1850,10 +1850,10 @@
     {
       "date": "2027-01-01",
       "level": 4,
-      "count": 20
+      "count": 25
     }
   ],
-  "total": 248,
+  "total": 253,
   "current_streak": 20,
   "longest_streak": 20,
   "best_day": {
